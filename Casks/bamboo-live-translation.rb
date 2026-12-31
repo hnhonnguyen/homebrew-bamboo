@@ -1,6 +1,6 @@
 cask "bamboo-live-translation" do
   version "0.6.12"
-  sha256 "ab8f114f7cb9e3bbbbf24bc4d22b268dc8c0191379b5777a2d729917bcca918a"
+  sha256 "dd9257a45f97df6dc2fe06204435ec2dc15b0d17091fe5a9888f8cd1964d1e57"
 
   url "https://github.com/hnhonnguyen/homebrew-bamboo/releases/download/v#{version}/Bamboo-Live-Translation-#{version}.dmg"
   name "Bamboo Live Translation"
@@ -12,7 +12,7 @@ cask "bamboo-live-translation" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Bamboo Live Translation.app"
 
