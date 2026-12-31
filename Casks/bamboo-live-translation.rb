@@ -1,8 +1,8 @@
 cask "bamboo-live-translation" do
   version "0.6.12"
-  sha256 "dd9257a45f97df6dc2fe06204435ec2dc15b0d17091fe5a9888f8cd1964d1e57"
+  sha256 "f940fc1072488400883b9987ac7eeb2827ee2672fe938859e72b157a98d18ace"
 
-  url "https://github.com/hnhonnguyen/homebrew-bamboo/releases/download/v#{version}/Bamboo-Live-Translation-#{version}.dmg"
+  url "https://github.com/hnhonnguyen/homebrew-bamboo/releases/download/v#{version}/Bamboo-Live-Translation-#{version}-arm64.dmg"
   name "Bamboo Live Translation"
   desc "On-device live speech translation (TinyASR + Hy-MT2 + TTS)"
   homepage "https://github.com/hnhonnguyen/bamboo-live-translation"
