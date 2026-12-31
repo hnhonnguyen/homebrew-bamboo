@@ -16,6 +16,15 @@ cask "bamboo-live-translation" do
 
   app "Bamboo Live Translation.app"
 
+  caveats <<~EOS
+    Bamboo Live Translation is ad-hoc signed (not notarized by Apple).
+    If macOS blocks the first launch:
+      1. Try opening the app once.
+      2. Open System Settings -> Privacy & Security and click "Open Anyway".
+    Or clear the quarantine flag from Terminal:
+      xattr -dr com.apple.quarantine "/Applications/Bamboo Live Translation.app"
+  EOS
+
   zap trash: [
     "~/Library/Application Support/com.bamboo.livetranslation",
     "~/Library/Caches/com.bamboo.livetranslation",
