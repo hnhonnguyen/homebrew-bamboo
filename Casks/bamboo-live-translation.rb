@@ -1,6 +1,6 @@
 cask "bamboo-live-translation" do
-  version "0.6.16"
-  sha256 "4070f93762b76e50b1fe2c9b5a55971682ed72ac6c48b96fec167223cf33f298"
+  version "0.6.17"
+  sha256 "72027dd365f3b81f7e446420df7c41705d82a0ceb02bd1bf341870b3b16a333e"
 
   url "https://github.com/hnhonnguyen/homebrew-bamboo/releases/download/v#{version}/Bamboo-Live-Translation-#{version}-arm64.dmg"
   name "Bamboo Live Translation"
