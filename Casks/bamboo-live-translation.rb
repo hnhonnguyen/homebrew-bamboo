@@ -1,6 +1,6 @@
 cask "bamboo-live-translation" do
-  version "0.6.29"
-  sha256 "1b736f7ff5ec34e6052c950c7e0e9335b2f189f040e47c596d06c7bf1aa390f2"
+  version "0.6.30"
+  sha256 "85e1d993abc469c35e49cd244af35c40d7a9244ea9e05a553a6d9987d1d070e3"
 
   url "https://github.com/hnhonnguyen/homebrew-bamboo/releases/download/v#{version}/Bamboo-Live-Translation-#{version}-arm64.dmg"
   name "Bamboo Live Translation"
@@ -15,6 +15,7 @@ cask "bamboo-live-translation" do
   depends_on macos: :sonoma
 
   app "Bamboo Live Translation.app"
+  binary "#{appdir}/Bamboo Live Translation.app/Contents/MacOS/bamboo-mcp"
 
   caveats <<~EOS
     Bamboo Live Translation is ad-hoc signed (not notarized by Apple).
